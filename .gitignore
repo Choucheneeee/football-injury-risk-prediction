@@ -3,3 +3,23 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Modèles lourds (à ignorer si tu ne veux pas les versionner)
+# models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
